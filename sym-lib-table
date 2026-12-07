@@ -1,0 +1,10 @@
+(sym_lib_table
+  (version 7)
+  (lib
+    (name "easyeda2kicad")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/library/symbols/Rockchip.kicad_sym")
+    (options "")
+    (descr "Rockchip project symbols")
+  )
+)
